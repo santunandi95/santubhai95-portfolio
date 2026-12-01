@@ -1,4 +1,4 @@
-✦ Santu Nandi – AI & Data Analyst, Machine Learning Portfolio...
+✦ Santu Nandi – AI & Data Analyst, Machine Learning Portfolio
 
 A modern, high-performance portfolio showcasing my expertise in Data Analytics, Machine Learning, and AI-driven solutions.
 
